@@ -77,6 +77,11 @@ Our Website Scraping Analyzer provides the blueprint for Amazon scraping operati
 |------|-------|--------------|-------|------------|
 | [amazon-product-api](https://github.com/drawrowfly/amazon-product-api) | ⭐ 691 | 2024-07-05 | immediate | ❌ No |
 
+
+
+### Benchmarks & Schema Validators
+- [amazon-scraping-benchmarks](https://github.com/pangolinfo/amazon-scraping-benchmarks) - Open-source BYOK schema validator and live benchmark suite (200 US ASINs, SP ad capture, and 2026 reviews login-wall tests across multiple providers, MIT license).
+
 ---
 
 ## 🔐 Need Rotating Proxies or CAPTCHA Solving for Amazon?<a id="rotating-proxies-or-captcha-solving-for-amazon"></a>
